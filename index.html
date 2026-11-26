@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RadheySham Cotton Wick pvt manufactures premium cotton wicks for homes, temples and organisations. Prepare a bulk quote inquiry.">
+  <meta name="theme-color" content="#111b29">
+  <title>RadheySham Cotton Wick pvt | Purity in every flame</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="seal" aria-hidden="true">♢</span><span>RadheySham<small>COTTON WICK PVT</small></span></a>
+  <button class="icon menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#manufacturing">Manufacturing</a><a href="#bulk">Bulk Orders</a><a href="#contact">Contact Us</a>
+  </nav>
+  <div class="tools">
+    <button class="theme" type="button" aria-label="Dark theme" aria-pressed="false"><span aria-hidden="true">☀</span><span aria-hidden="true">☾</span></button>
+    <button class="icon cart-open" type="button" aria-label="Shopping bag">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l1 13H4zM9 10V6a3 3 0 0 1 6 0v4"/></svg>
+      <span id="cart-count" hidden></span>
+    </button>
+    <a class="gold nav-quote" href="#bulk">Request a Quote</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-roledescription="carousel" aria-label="About RadheySham">
+    <div class="hero-image"></div><div class="light"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy" aria-live="polite">
+        <p class="eyebrow">RADHEYSHAM COTTON WICK PVT</p>
+        <h1 id="hero-title">Purity in<br><em>every flame.</em></h1>
+        <p id="hero-description">Premium cotton wicks for everyday rituals, sacred occasions and bulk requirements.</p>
+      </div>
+      <div class="actions"><a class="gold" href="#products">Buy <span aria-hidden="true">↗</span></a><a class="outline" href="#bulk">Request a Quote</a></div>
+      <div class="carousel-controls"><button class="round" type="button" id="prev" aria-label="Previous slide">←</button><span id="slide-count" aria-hidden="true">01 / 04</span><button class="round" type="button" id="next" aria-label="Next slide">→</button></div>
+    </div>
+    <a class="scroll-link" href="#about">Explore <span aria-hidden="true">↓</span></a>
+  </section>
+  <section class="wrap about" id="about">
+    <div><p class="eyebrow">OUR STORY</p><h2>Made with care.<br><em>Rooted in tradition.</em></h2></div>
+    <p>We manufacture premium cotton wicks and sell them under our own RadheySham brand. We aim to keep everyday wicks affordable for homes, temples and organisations.</p>
+  </section>
+  <section class="manufacturing" id="manufacturing">
+    <div class="wrap material">
+      <figure><img src="assets/cotton.jpg" alt="Illustrative still life of raw cotton and twisted cotton wicks" width="1200" height="800" loading="lazy"></figure>
+      <div><p class="eyebrow">MANUFACTURING</p><h2>It starts<br>with <em>cotton.</em></h2><p>Premium cotton is at the heart of our wicks. We manufacture and sell them under our own brand.</p><a class="text-link" href="#bulk">Talk to us about bulk requirements ↗</a></div>
+    </div>
+  </section>
+  <section class="wrap collection" id="products">
+    <p class="eyebrow">OUR PRODUCTS</p><h2>The wick <em>collection.</em></h2>
+    <div id="catalog-empty" class="empty"><p>Product listings and online ordering are being prepared. For availability and bulk requirements, start a quote inquiry.</p><a class="gold" href="#bulk">Request a Quote ↗</a></div>
+    <div id="catalog-ui" hidden><div class="rail-controls"><button class="round" id="rail-prev" type="button" aria-label="Previous products">←</button><button class="round" id="rail-next" type="button" aria-label="Next products">→</button></div><div id="rail" class="rail" tabindex="0" aria-label="Product collection"></div><progress id="rail-progress" value="0" max="1" aria-label="Product gallery position"></progress></div>
+  </section>
+  <section class="customers">
+    <div class="wrap"><p class="eyebrow">WHO WE SERVE</p><h2>For every <em>kind of gathering.</em></h2>
+      <div class="segments">
+        <article><span aria-hidden="true">◇</span><h3>Temples</h3><p>Cotton wicks for daily worship and sacred occasions.</p></article>
+        <article><span aria-hidden="true">▤</span><h3>Government organisations</h3><p>Quote inquiries for institutional requirements.</p></article>
+        <article><span aria-hidden="true">✧</span><h3>NGOs</h3><p>Bulk inquiries for community events and programmes.</p></article>
+        <article><span aria-hidden="true">◉</span><h3>Individuals</h3><p>Cotton wicks for home rituals and celebrations.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="quote" id="bulk">
+    <div class="wrap quote-grid">
+      <div>
+        <p class="eyebrow">BULK ORDERS</p><h2>Request a <em>Bulk Quote.</em></h2>
+        <p id="quote-note">You can prepare and download your inquiry here. Online submission is currently unavailable.</p>
+        <form id="quote-form" aria-describedby="quote-note">
+          <label>Full name<input name="name" autocomplete="name" maxlength="120" required></label>
+          <label>Organisation name<input name="organisation" autocomplete="organization" maxlength="160"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
+          <label>Product requirement<input name="product" id="requirement" maxlength="160" required></label>
+          <label>Required quantity<input name="quantity" type="number" min="1" max="1000000000" step="1" required></label>
+          <label class="wide">Additional message<textarea name="message" rows="3" maxlength="2000"></textarea></label>
+          <div class="wide"><button class="gold" type="submit" id="quote-submit">Download Inquiry</button><p class="status" id="quote-status" role="status"></p></div>
+        </form>
+      </div>
+      <div class="quote-photo" aria-hidden="true"></div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap footer-grid"><div><a class="brand" href="#home"><span class="seal" aria-hidden="true">♢</span><span>RadheySham<small>COTTON WICK PVT</small></span></a><p><em>Purity in every flame.</em></p></div><div><h2>Explore</h2><a href="#about">About Us</a><a href="#products">Products</a><a href="#manufacturing">Manufacturing</a></div><div><h2>Contact Us</h2><a href="#bulk">Bulk order inquiries</a><div id="contact-links"></div></div></div>
+  <svg class="landscape" viewBox="0 0 1200 160" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.2"><path d="M0 140Q130 95 255 134T540 139T840 115T1200 147M0 153Q140 124 270 150T510 145T840 144T1200 154M690 123V94h44v28m-51-28h58l-11-12h-36zm13-12 15-42 16 42m-16-42v-9m35 91V76h68v51m-77-51h85l-14-15h-55zm19-15 24-48 25 48m-25-48V4m39 124V98h43v32m-50-32h57l-10-12h-37zm16-12 13-34 14 34m-14-34v-8M770 123V98q10-20 20 0v28M110 138q0-38-17-67m17 49q11-30 29-44m-31 37q-20-13-37-8m22-34q-18-5-12-16 9-5 12 2 7-12 14-3 4 11-14 17zm46 5q-13-7-9-16 9-3 12 3 8-7 14 1 0 10-17 12zM1010 133q3-29 19-48m-18 34q-12-19-28-21m46-13q-12-10-6-15 6-5 10 2 8-7 12 1 1 11-16 12z"/></g></svg>
+</footer>
+<dialog id="quick-view" aria-labelledby="quick-title"></dialog>
+<dialog id="cart" class="drawer" aria-labelledby="cart-title"><div class="dialog-head"><h2 id="cart-title">Shopping bag</h2><button type="button" data-close class="round" aria-label="Close shopping bag">×</button></div><div id="cart-items"></div><div id="cart-bottom" hidden><p id="cart-total"></p><button type="button" class="gold" id="checkout">Checkout</button><p id="checkout-status" role="status"></p></div></dialog>
+</body>
+</html>
